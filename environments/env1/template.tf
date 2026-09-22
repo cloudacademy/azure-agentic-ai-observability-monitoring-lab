@@ -74,6 +74,9 @@ resource "azurerm_cognitive_account_project" "project" {
 }
 
 resource "azurerm_cognitive_deployment" "chat_model" {
+  # Serialize child-resource operations on the shared account to avoid Azure 409 conflicts.
+  depends_on = [azurerm_cognitive_account_project.project]
+
   name                 = "chat-model"
   cognitive_account_id = azurerm_cognitive_account.airesource.id
 
