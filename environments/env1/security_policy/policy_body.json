@@ -242,8 +242,7 @@
     },
     "allowedModels": {
       "value": [
-        "gpt-4.1",
-        "gpt-5-mini"
+        "gpt-5.4-nano"
       ]
     },
     "kiloTokenPerMinuteQuota":

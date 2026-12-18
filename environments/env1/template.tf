@@ -82,8 +82,8 @@ resource "azurerm_cognitive_deployment" "chat_model" {
 
   model {
     format  = "OpenAI"
-    name    = "gpt-5-nano"
-    version = "2025-08-07"
+    name    = "gpt-5.4-nano"
+    version = "2026-03-17"
   }
 
   sku {
