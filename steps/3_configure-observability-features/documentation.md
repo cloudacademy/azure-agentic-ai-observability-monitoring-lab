@@ -34,11 +34,11 @@ In this lab step, you will configure observability features for your AI agent us
 
     ![](./assets/image-6.png){: style="width:205px"}
 
-    The Monitor tab summarizes key operational metrics for your AI agent, such as token usage and estimated cost, along with the status of evaluation features. Further down the page, charts for agent runs, Gen AI errors, token usage, and tool calls help you track the health and performance of your agent over time.
+    The Monitor tab provides an overview of key operational metrics for your AI agent. Scroll down to the **Operational metrics** section to see charts for agent runs, Gen AI errors, token usage, and tool calls. This information helps you track the health and performance of your agent over time.
 
     ![](./assets/image-7.png){: style="width:620px"}
 
-    *Note*: It can take a few minutes for the charts to populate with data. Refresh the page if you do not see any data after a few minutes.
+    *Note*: It can take up to 10 minutes for the charts to populate with data. Refresh the page if you do not see any data after a few minutes. You can continue with the next instructions while you wait.
 
     In addition to monitoring, Foundry also provides automated agent evaluations.
 
@@ -84,7 +84,9 @@ In this lab step, you will configure observability features for your AI agent us
 
     ![](assets/evalSubmit.png){: style="width:485px"}
 
-    *Note*: The Azure AI User role is automatically assigned to the Foundry project managed identity when running the previous lab step's validation check. This is a requirement for recurring evaluations. It may take a few minutes for the role assignment to propagate before enabling evaluations. If you see a warning, you can safely ignore it and proceed.
+    The **eval-safety** evaluation details page is displayed. The first evaluation run starts shortly after the evaluation is created.
+
+    *Note*: Recurring evaluations require the Azure AI User role to be assigned to the Foundry project managed identity. The role was assigned for you when the lab environment was created. If you see a role assignment warning, you can safely ignore it and proceed.
 
 1. Return to your agent's **Monitor** tab by clicking **Agents** in the left sidebar, selecting your agent, and clicking **Monitor** at the top of the page.
 
@@ -118,7 +120,7 @@ In this lab step, you will configure observability features for your AI agent us
 
 1. Click **View results in Logs** just above the query to open the Log Analytics workspace.
 
-    There won't be any evaluation results yet since you just enabled continuous evaluations, but you can inspect the events that are transmitted.
+    The query calculates the pass rate of each evaluator in your recurring evaluation. The first recurring evaluation run usually completes within a few minutes of creating the evaluation, so you may already see a **PassRate** for each safety evaluator. Either way, you can inspect the evaluation events that are transmitted.
 
 1. Close the **Queries hub** pop-up and the **New: Agent-powered log analysis** callout if they appear, and click the table icon on the left to view available tables, then click **Run** next to **customEvents**:
 
@@ -128,7 +130,7 @@ In this lab step, you will configure observability features for your AI agent us
 
     ![](./assets/image-9-4.png){: style="width:620px"}
 
-    The **gen_ai.evaluation.score.value** and **gen_ai.evaluation.testing_criteria.name** properties are of particular interest, as they contain the evaluation score and the name of the evaluation criteria (e.g., Coherence, Fluency) for each evaluation result transmitted by Foundry.
+    The **gen_ai.evaluation.score.value** and **gen_ai.evaluation.testing_criteria.name** properties are of particular interest, as they contain the evaluation score and the name of the evaluation criteria (e.g., IntentResolution, Violence) for each evaluation result transmitted by Foundry. Results from the playground metrics you selected in the previous lab step and from your recurring safety evaluation are both included.
 
 ### Summary
 

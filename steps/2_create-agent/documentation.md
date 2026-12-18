@@ -72,6 +72,8 @@ In this lab step, you will connect Application Insights to the Foundry project a
 
     ![](./assets/image-9-10.png){: style="width:620px"}
 
+    *Note*: If a **Status unavailable** warning is displayed in the chat pane, you can continue. The warning clears once the agent responds to its first message.
+
 1. Enter the following instructions in the **Instructions** pane on the left:
 
     ```
@@ -101,7 +103,7 @@ In this lab step, you will connect Application Insights to the Foundry project a
 
     The agent will respond with a similar answer to the following:
 
-    ![](assets/20251229161353.png){: style="width:355px"}
+    ![](assets/20251229161353.png){: style="width:435px"}
 
 1. At the bottom of the agent response, the following information is displayed:
 
