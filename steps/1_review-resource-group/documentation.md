@@ -20,21 +20,24 @@ In this lab step, you will explore the Azure Resource Group that was created as 
     - Foundry project: A project-scoped workspace within a Foundry resource used to organize AI development assets such as agents, model deployments, evaluations, traces, datasets, indexes, and connections. Foundry projects are Azure child resources of the parent Foundry resource.
     - Application Insights: The application performance management service that provides insights into the performance and usage of your AI agents. Application Insights stores its telemetry in a connected Log Analytics workspace, letting you query, correlate, and visualize AI agent performance data with Kusto-based analytics.
     - Log Analytics Workspace: The centralized repository for collecting and analyzing log data from various sources, including your AI agents. It enables you to perform advanced queries and create visualizations to gain insights into your agents' behavior.
-    
 
-1. Navigate to the [Microsoft Foundry portal](https://ai.azure.com) and click **Start building** button in the upper-right corner:
+1. Navigate to the [Microsoft Foundry portal](https://ai.azure.com) and click **Sign in** in the upper-right corner:
 
-    ![](./assets/image-5.png){: style="width:120px"}
+    ![](./assets/image-5.png){: style="width:64px"}
 
     If required, sign in with your student credentials.
 
-1. Select the only available project:
+1. On the **All resources** page, click the name of the only available project:
 
     ![](./assets/image-8.png){: style="width:382px"}
 
-    You will be presented with the Microsoft Foundry homepage:
+1. If a project setup pop-up is displayed, click **Skip**.
+
+    You will be presented with the Microsoft Foundry project homepage:
 
     ![](./assets/image-7.png){: style="width:620px"}
+
+    The **Build** and **Manage** links at the top of the page switch between building AI assets, such as agents and models, and managing project settings, such as connections. The left-hand menu lists the pages available in the current section.
 
 
 ### Summary
